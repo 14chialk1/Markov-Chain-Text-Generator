@@ -13,7 +13,7 @@ int main() {
     for (i=0; i<text_length; i++)
     char letter [text_length];
     char letter [text_length]={MC[i]};
-    
+
 
 
 
